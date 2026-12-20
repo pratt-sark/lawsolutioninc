@@ -1,0 +1,391 @@
+/* Page-specific layouts */
+
+/* Home Hero */
+.hero {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding-block: var(--space-16);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-block: var(--space-24);
+  }
+}
+
+.hero__content {
+  max-width: 760px;
+}
+
+.hero__title {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.hero__subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-slate);
+  line-height: var(--leading-normal);
+  max-width: 60ch;
+  margin-bottom: var(--space-8);
+}
+
+/* Interior Page Header */
+.page-header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding-block: var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .page-header {
+    padding-block: var(--space-16);
+  }
+}
+
+.page-header__lead {
+  margin-top: var(--space-4);
+  font-size: var(--text-lg);
+  color: var(--color-slate);
+  max-width: 62ch;
+}
+
+/* Home About Snapshot */
+.split-grid {
+  display: grid;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .split-grid {
+    grid-template-columns: 1fr 1.35fr;
+    gap: var(--space-12);
+  }
+}
+
+/* Practice Areas Grid (3 columns desktop) */
+.cards-grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Credentials & Jurisdiction Strip */
+.credentials-grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .credentials-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+}
+
+.credential-item {
+  border-left: 2px solid var(--color-accent);
+  padding-left: var(--space-5);
+}
+
+.credential-item__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: var(--space-2);
+}
+
+.credential-item__value {
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+/* Contact Band */
+.contact-band {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .contact-band {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.contact-band__text {
+  max-width: 58ch;
+}
+
+/* About: Advocate Profile Cards */
+.profile-grid {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .profile-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+}
+
+.profile-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-ink);
+  border-radius: var(--radius-sm);
+  padding: var(--space-8);
+}
+
+.profile-card__role {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-2);
+}
+
+.profile-card__name {
+  font-size: var(--text-xl);
+  color: var(--color-ink);
+  margin-bottom: var(--space-5);
+}
+
+.profile-meta {
+  display: grid;
+  gap: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-5);
+}
+
+.profile-meta__row {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.profile-meta__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.profile-meta__value {
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+}
+
+/* Practice Areas Detail Page */
+.jump-nav {
+  background-color: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-6);
+  margin-bottom: var(--space-12);
+}
+
+.jump-nav__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: var(--space-4);
+}
+
+.jump-nav__list {
+  display: grid;
+  gap: var(--space-2) var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .jump-nav__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .jump-nav__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.jump-nav__link {
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  text-decoration: none;
+  padding-block: var(--space-1);
+  border-bottom: 1px solid transparent;
+  display: inline-block;
+}
+
+.jump-nav__link:hover {
+  color: var(--color-accent-hover);
+  border-bottom-color: var(--color-accent);
+}
+
+.practice-section {
+  scroll-margin-top: calc(var(--header-height) + var(--space-6));
+  padding-block: var(--space-10);
+  border-top: 1px solid var(--color-border);
+}
+
+.practice-section:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.practice-section__layout {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .practice-section__layout {
+    grid-template-columns: 0.9fr 1.3fr;
+    gap: var(--space-12);
+  }
+}
+
+.practice-section__number {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--color-accent);
+  margin-bottom: var(--space-2);
+}
+
+.practice-section__summary {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-slate);
+}
+
+.scope-list {
+  list-style: none;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.scope-list li {
+  position: relative;
+  padding-left: var(--space-5);
+  font-size: var(--text-base);
+  color: var(--color-slate);
+}
+
+.scope-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 1px;
+  background-color: var(--color-accent);
+}
+
+/* Contact Page */
+.contact-layout {
+  display: grid;
+  gap: var(--space-10);
+}
+
+@media (min-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 1fr 1.25fr;
+    gap: var(--space-12);
+    align-items: start;
+  }
+}
+
+.contact-details {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.contact-detail {
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contact-detail:last-of-type {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.contact-detail__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: var(--space-2);
+}
+
+.contact-detail__value {
+  font-size: var(--text-base);
+  color: var(--color-ink);
+  font-style: normal;
+}
+
+.form-panel {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-8);
+}
+
+.form-panel__title {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-2);
+}
+
+.form-panel__note {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  margin-bottom: var(--space-6);
+}
+
+/* 404 Page */
+.not-found {
+  max-width: 58ch;
+  padding-block: var(--space-12);
+}
+
+.not-found__code {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-3);
+}
+
+.not-found__title {
+  margin-bottom: var(--space-4);
+}
+
+.not-found__body {
+  margin-bottom: var(--space-8);
+}
